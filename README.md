@@ -1,3 +1,3 @@
-hi im [vani](https://github.com/mualani) 🐇 im 15, -13 dni. intp and 6w5<br>
-free 🇵🇸. i like hetalia and countryhumans<br>
-[helpourpeople𓈒](https://helpourpeople.carrd.co/) [boycott israel𓈒](https://boycott-israel.org/) [arab.org](https://arab.org/)
+hi im koma 🐇 im 16, she/her. i love dw<br>
+i like ginger and looey, c*h encouraged :-)<br>
+dni bigots & -14. anyone else is ok to int
